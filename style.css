@@ -1,0 +1,41 @@
+body {
+    height: 100vh;
+}
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: lightblue;
+    margin: 10px;
+    text-align: center;
+    line-height: 100px;
+    font-weight: bold;
+}
+.box1 {
+    position: relative;
+    left: 50px;
+    top: 20px;
+}
+.box2 {
+    position: absolute;
+    right: 50px;
+    top: 50px;
+    background-color: rgb(90, 56, 44);
+ }
+ .container {
+    position: relative;
+    width: 400px;
+    height: 200px;
+    background-color: lightgray;
+}
+.box3 {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: yellowgreen;
+ }
+ .center-box {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
